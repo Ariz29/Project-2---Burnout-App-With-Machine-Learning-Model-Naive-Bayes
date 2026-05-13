@@ -135,16 +135,16 @@ with col1:
 
     caffeine_intake = st.number_input(
         "Caffeine Intake",
-        min_value=0.0,
-        max_value=20.0,
+        min_value=0,
+        max_value=20,
         value=None,
         placeholder="Input caffeine intake"
     )
 
     bugs_per_day = st.number_input(
         "Bugs Per Day",
-        min_value=0.0,
-        max_value=20.0,
+        min_value=0,
+        max_value=19,
         value=None,
         placeholder="Input bugs per day"
     )
@@ -153,16 +153,16 @@ with col2:
 
     commits_per_day = st.number_input(
         "Commits Per Day",
-        min_value=0.0,
-        max_value=50.0,
+        min_value=0,
+        max_value=29,
         value=None,
         placeholder="Input commits per day"
     )
 
     meetings_per_day = st.number_input(
         "Meetings Per Day",
-        min_value=0.0,
-        max_value=10.0,
+        min_value=0,
+        max_value=9,
         value=None,
         placeholder="Input meetings per day"
     )
@@ -178,7 +178,7 @@ with col2:
     exercise_hours = st.number_input(
         "Exercise Hours",
         min_value=0.0,
-        max_value=24.0,
+        max_value=2.0,
         value=None,
         placeholder="Input exercise hours"
     )
