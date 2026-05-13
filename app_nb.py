@@ -103,16 +103,16 @@ with col1:
 
     age = st.number_input(
         "Age",
-        min_value=20.0,
-        max_value=44.0,
+        min_value=20,
+        max_value=44,
         value=None,
         placeholder="Input age"
     )
 
     experience_years = st.number_input(
         "Experience Years",
-        min_value=0.0,
-        max_value=50.0,
+        min_value=0,
+        max_value=20,
         value=None,
         placeholder="Input experience years"
     )
@@ -126,11 +126,11 @@ with col1:
     )
 
     sleep_hours = st.number_input(
-        "Sleep Hours",
-        min_value=0.0,
-        max_value=24.0,
+        "Sleep Hours (Per Day)",
+        min_value=0,
+        max_value=24,
         value=None,
-        placeholder="Input sleep hours"
+        placeholder="Input sleep hours per day"
     )
 
     caffeine_intake = st.number_input(
@@ -188,7 +188,6 @@ with col2:
         min_value=0.0,
         max_value=100.0,
         value=None,
-        step=0.1,
         placeholder="Input stress level"
     )
 
